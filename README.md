@@ -62,6 +62,32 @@ Send this in the request body
 
 ![DELETE REQUEST](/delete.jpeg)
 
+## Run Locally
+
+Clone the project
+
+```bash
+  git clone https://link-to-project
+```
+
+Go to the project directory
+
+```bash
+  cd SE_Lab_REST_API
+```
+
+Install dependencies
+
+```bash
+  pip install -r requirements.txt
+```
+
+Start the server
+
+```bash
+  py server.py
+```
+
 
 
 
